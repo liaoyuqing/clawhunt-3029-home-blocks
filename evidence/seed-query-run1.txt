@@ -1,0 +1,12 @@
+$ python C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe scripts/seed_home.py --print-blocks
+page: slug=home page_type=home id=b4b7ad49-ae28-47f3-83f6-ed31c42faa86
+block: hero sort_order=10
+block: highlight_stats sort_order=20
+block: featured_events sort_order=30
+block: space_teaser sort_order=40
+block: join_cta sort_order=50
+seeded=5 replaced=0 created_page=True
+block_types=hero,highlight_stats,featured_events,space_teaser,join_cta
+sort_orders=10,20,30,40,50
+
+EXIT=0

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+env/
+node_modules/
+*.log
+.env
+session-id.txt
+REQUIREMENT.md
+HANDOFF.md
+REVIEW.md
+BLOCKER.md
+tools_tmp_*.py

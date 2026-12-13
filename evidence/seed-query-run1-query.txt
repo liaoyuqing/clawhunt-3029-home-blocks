@@ -1,0 +1,8 @@
+$ python C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe scripts/query_home_blocks.py
+slug=home count=5
+block_types=hero,highlight_stats,featured_events,space_teaser,join_cta
+sort_orders=10,20,30,40,50
+strictly_increasing=True
+result=OK
+
+EXIT=0

@@ -1,0 +1,7 @@
+count = 5
+block_type, sort_order
+hero, 10
+highlight_stats, 20
+featured_events, 30
+space_teaser, 40
+join_cta, 50
